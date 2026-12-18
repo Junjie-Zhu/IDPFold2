@@ -2,15 +2,14 @@
 
 ![python](https://img.shields.io/badge/-Python_3.11-blue?logo=python&logoColor=white) [![pytorch](https://img.shields.io/badge/PyTorch_2.0+-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/get-started/locally/) [![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.18239595.svg)](https://doi.org/10.5281/zenodo.18239595)
 
-Implementation for [***Extending Conformational Ensemble Prediction to Multidomain Proteins and Protein Complex***](https://www.biorxiv.org/content/10.64898/2026.01.14.699584v1).
-
-***Under construction***
+Implementation for [***Conformational ensemble prediction for multidomain proteins and complexes***](https://www.nature.com/articles/s41586-026-11440-4).
 
 `Recent news and updates`
 
 * [2026-04-16] A colab notebook is available now, try it [here](https://colab.research.google.com/github/Junjie-Zhu/IDPFold2/blob/main/notebooks/IDPFold2_colab_monomer_preview.ipynb). Please note that the notebook was tested with Colab runtime version 2026.04, and you may have to change to this version if the latest one does not work.
 * [2026-07-20] We provide optimized [PeptoneBench](https://github.com/PeptoneLtd/peptonebench/tree/main), please refer to [benchmarks/peptonebench](benchmarks/peptonebench) for full guidance.
 * [2026-09-29] We optimized the [benchmark](benchmarks) pipelines, and updated supplementary data on [Zenodo](https://doi.org/10.5281/zenodo.18239595).
+* [2026-12-18] Our work is now published in *Nature*!
 
 ## Description
 
